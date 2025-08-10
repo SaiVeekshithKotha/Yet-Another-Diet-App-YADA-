@@ -411,10 +411,6 @@ c_1;PBJ Sandwich;sandwich,peanut,jelly;b_3:1,b_5:1
 4. Update documentation
 5. Test edge cases
 
-## 📝 License
-
-This project is part of an academic assignment and is intended for educational purposes.
-
 ## 🎯 Future Enhancements
 
 Potential improvements for the application:
